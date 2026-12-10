@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "key": "bashrc",
+    "name": "bashrc",
+    "tagline": "",
+    "locale": "fr-FR"
+  },
+  "profile": "minimal",
+  "modules": {},
+  "branding": {
+    "brandName": "bashrc",
+    "accent": "#2271b1",
+    "accentDark": "#60a5fa"
+  },
+  "access": {
+    "sitePrivate": false,
+    "membersOnly": false
+  },
+  "runtime": {
+    "port": 3493,
+    "publicBaseUrl": "http://localhost:3493"
+  }
+}

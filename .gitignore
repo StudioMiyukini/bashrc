@@ -1,0 +1,29 @@
+# Dependances et artefacts de build
+node_modules
+dist
+*.log
+logs/
+
+# Configuration locale et secrets — ne JAMAIS committer
+.env
+.env.local
+.session-secret
+ecosystem.config.cjs
+
+# Donnees d'execution : le contenu est ignore, le dossier est conserve
+# (le serveur ecrit dedans des le premier demarrage).
+uploads/*
+!uploads/.gitkeep
+cloud/*
+!cloud/.gitkeep
+
+# Sauvegardes produites par « npm run export »
+export/
+
+.DS_Store
+
+# Index MSCM (regénéré)
+mscm_index/
+
+# Scripts du .bashrc assemblés par /srv/app/bashrc/construire.sh
+/fichiers/
